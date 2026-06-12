@@ -25,10 +25,10 @@ type SendTransferCmd struct {
 
 // SendTransferResult is the output DTO.
 type SendTransferResult struct {
-	TransferID string
-	Algorithm  string
-	OriginalBytes  int64
-	CompressedBytes int64
+	TransferID      string `json:"transfer_id"`
+	Algorithm       string `json:"algorithm"`
+	OriginalBytes   int64  `json:"original_bytes"`
+	CompressedBytes int64  `json:"compressed_bytes"`
 }
 
 // SendTransferHandler orchestrates the send use-case.
