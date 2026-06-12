@@ -1,0 +1,34 @@
+# Go server
+server/vendor/
+server/*.exe
+server/*.test
+server/coverage.out
+
+# C++ client
+client/build/
+client/CMakeFiles/
+client/cmake_install.cmake
+client/CMakeCache.txt
+client/Makefile
+client/compile_commands.json
+client/*.a
+client/*.o
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+**/.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
