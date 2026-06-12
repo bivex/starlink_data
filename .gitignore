@@ -6,6 +6,7 @@ server/coverage.out
 
 # C++ client
 client/build/
+client/.cache/
 client/CMakeFiles/
 client/cmake_install.cmake
 client/CMakeCache.txt
